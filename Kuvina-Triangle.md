@@ -7,6 +7,7 @@ here are a list of other variations you can make to the Kuvina Triangle:
 * the *shadow version*, where you add the 2 on the sides and subtract the middle;
 * the *bi skew version*, where you add the one on the left and the other in the middle, but ignore the right one;
 * the *shadow skew version*, which is not what it sounds like, but you add the left and middle and subtract the right one.  
+  
 the list could go on and on, and all are available in the Kuvina Triangle generator i made: you can change row 24 to whichever operation you want.
 ## generator
 the normal fractal generator itself takes an argument, which is the modulus to use when generating the fractal. it saves the result to an image file called `triangle.png`, where you can view the beautiful Kuvina Triangle.  
